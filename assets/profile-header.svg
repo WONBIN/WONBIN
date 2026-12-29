@@ -1,25 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 224" width="900" height="224" role="img" aria-labelledby="title desc">
-<title id="title">Wonbin Seo — AI research and software development</title><desc id="desc">Navy and slate technical portfolio banner with a geometric neural network motif.</desc>
-<defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0B1220"/><stop offset="1" stop-color="#172C44"/></linearGradient>
-  <linearGradient id="accent"><stop stop-color="#60A5FA"/><stop offset="1" stop-color="#5EEAD4"/></linearGradient>
-  <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#7895B0" stroke-opacity=".09"/></pattern>
-</defs>
-<rect x="1" y="1" width="898" height="222" rx="18" fill="url(#bg)" stroke="#3E5972" stroke-width="1.5"/>
-<rect x="1" y="1" width="898" height="222" rx="18" fill="url(#grid)"/>
-<path d="M18 105V19h88" fill="none" stroke="#60A5FA" stroke-opacity=".32" stroke-width="1.5"/>
-<rect x="38" y="30" width="202" height="27" rx="13.5" fill="#20364D" stroke="#47637A"/>
-<circle cx="53" cy="43.5" r="4" fill="#5EEAD4"/>
-<text x="65" y="48" font-family="Consolas,Menlo,monospace" font-size="12" font-weight="700" fill="#BBD0E5" letter-spacing=".9">PNU · COMPUTER SCIENCE</text>
-<text x="38" y="112" font-family="Segoe UI,Arial,sans-serif" font-size="52" font-weight="750" fill="#F4F8FC" letter-spacing="-1.8">Wonbin Seo</text>
-<rect x="40" y="128" width="116" height="3" rx="1.5" fill="url(#accent)"/>
-<text x="40" y="164" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="600" fill="#C6D7E9">AI research &amp; software development</text>
-<text x="40" y="191" font-family="Consolas,Menlo,monospace" font-size="14" fill="#8CA7C0">LLM  /  NLP  /  Reliable reasoning</text>
-<g transform="translate(665,28)">
-  <rect x="0" y="0" width="202" height="168" rx="15" fill="#102237" stroke="#3A5873"/>
-  <path d="M28 45L100 28L172 53M28 45L100 84L172 53M28 84L100 28M28 84L100 84M28 84L100 139M28 126L100 84M28 126L100 139M100 28L172 111M100 84L172 111M100 139L172 53M100 139L172 111" fill="none" stroke="#5684A7" stroke-opacity=".65" stroke-width="1.4"/>
-  <g fill="#102237" stroke="#60A5FA" stroke-width="2"><circle cx="28" cy="45" r="5"/><circle cx="28" cy="84" r="5"/><circle cx="28" cy="126" r="5"/><circle cx="100" cy="28" r="6"/><circle cx="100" cy="139" r="6"/><circle cx="172" cy="53" r="6"/><circle cx="172" cy="111" r="6"/></g>
-  <circle cx="100" cy="84" r="10" fill="#5EEAD4" fill-opacity=".12" stroke="#5EEAD4" stroke-opacity=".6"/>
-  <circle cx="100" cy="84" r="5" fill="#5EEAD4"/>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="224" viewBox="0 0 900 224" role="img" aria-labelledby="title desc">
+  <title id="title">Wonbin Seo | PNU CSE</title>
+  <desc id="desc">A minimal command prompt window with Wonbin Seo's name, research interests and portfolio areas.</desc>
+  <rect x="1" y="1" width="898" height="222" rx="12" fill="#101923" stroke="#425365" stroke-width="1.5"/>
+  <path d="M13 1H887Q899 1 899 13V37H1V13Q1 1 13 1" fill="#263342"/>
+  <path d="M1 37H899" fill="none" stroke="#425365"/>
+  <g fill="#94A3B8"><circle cx="18" cy="19" r="5"/><circle cx="36" cy="19" r="5"/><circle cx="54" cy="19" r="5"/></g>
+  <rect x="79" y="8" width="106" height="29" rx="5" fill="#101923"/>
+  <text x="132" y="26" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="13" fill="#CDD9E5">README.md</text>
+  <g font-family="Consolas,Menlo,monospace">
+    <text x="38" y="73" font-size="15" fill="#78C7C2">C:\WONBIN&gt; <tspan fill="#DCE6EF">whoami</tspan></text>
+    <text x="38" y="124" font-size="45" font-weight="700" letter-spacing="-1.4" fill="#F4F7FA">Wonbin Seo</text>
+    <text x="40" y="155" font-size="17" fill="#B8C9D8">Computer Science &amp; Engineering / PNU</text>
+    <text x="40" y="182" font-size="15" fill="#8AACC8">LLM research · NLP · Software development</text>
+    <rect x="40" y="197" width="9" height="14" fill="#78C7C2"/>
+    <path d="M523 60V198" stroke="#334558" stroke-dasharray="2 5"/>
+    <text x="550" y="76" font-size="15" fill="#78C7C2">C:\WONBIN&gt; <tspan fill="#DCE6EF">dir</tspan></text>
+    <g font-size="15" fill="#C7D5E3">
+      <text x="550" y="108"><tspan fill="#71899F">[DIR]</tspan><tspan dx="12">research</tspan></text>
+      <text x="550" y="133"><tspan fill="#71899F">[DIR]</tspan><tspan dx="12">projects</tspan></text>
+      <text x="550" y="158"><tspan fill="#71899F">[DIR]</tspan><tspan dx="12">studies</tspan></text>
+      <text x="550" y="183"><tspan fill="#71899F">[MD]</tspan><tspan dx="20">README.md</tspan></text>
+    </g>
+  </g>
 </svg>
