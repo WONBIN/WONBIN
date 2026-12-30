@@ -30,7 +30,7 @@ I'm interested in making AI systems more reliable, especially in open-ended medi
 > **Beyond Accuracy: Measuring Reasoning Inconsistency of Large Language Models in Medical Domain**  
 > **Wonbin Seo**, Donghee Choi · *Database Research*, 2026
 >
-> Introduced Trace Inconsistency Rate (TIR) to measure discrepancies between LLM reasoning traces and their final answers in medical-domain tasks.
+> Applied Trace Inconsistency Rate (TIR) to medical-domain LLM evaluation, assessing whether reasoning traces support their final answers independently of answer accuracy.
 >
 > [Paper](https://wonbin.github.io/Beyond_Accuracy.pdf) · [Project page](https://wonbin.github.io/dbr-paper.html) · [KCI](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003373274)
 
